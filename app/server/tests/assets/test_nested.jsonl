@@ -1,0 +1,4 @@
+{"id": 1, "user": {"name": "Alice Johnson", "address": {"city": "Seattle", "state": "WA"}}, "tags": ["admin", "developer"], "metadata": {"created": "2024-01-01", "department": "Engineering"}}
+{"id": 2, "user": {"name": "Bob Smith", "address": {"city": "Portland", "state": "OR"}}, "tags": ["user"], "metadata": {"created": "2024-01-15", "department": "Sales"}}
+{"id": 3, "user": {"name": "Charlie Brown", "address": {"city": "San Francisco", "state": "CA"}}, "tags": [], "metadata": {"created": "2024-02-01"}}
+{"id": 4, "user": {"name": "Diana Prince", "address": {"city": "Los Angeles", "state": "CA"}}, "tags": ["admin", "manager", "hr"], "metadata": {"created": "2024-02-10", "department": "HR"}}
